@@ -1,0 +1,7 @@
+pandas
+numpy
+statsforecast
+hierarchicalforecast
+streamlit
+plotly
+openpyxl
